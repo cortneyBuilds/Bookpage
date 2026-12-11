@@ -80,9 +80,9 @@ If the extension's data practices change, this policy will be updated, the effec
 
 Questions about this policy can be sent to:
 
-**[Developer name]**
-**[Contact email address]**
-**[Project or website URL, if any]**
+**Cortney Robinson**
+
+**[&#x68;&#101;&#x6c;&#108;&#x6f;&#64;&#x63;&#111;&#x72;&#116;&#x6e;&#101;&#x79;&#114;&#x6f;&#98;&#x69;&#110;&#x73;&#111;&#x6e;&#46;&#x63;&#111;&#x6d;](mailto:&#109;&#x61;&#105;&#x6c;&#116;&#x6f;&#58;&#x68;&#101;&#x6c;&#108;&#x6f;&#64;&#x63;&#111;&#x72;&#116;&#x6e;&#101;&#x79;&#114;&#x6f;&#98;&#x69;&#110;&#x73;&#111;&#x6e;&#46;&#x63;&#111;&#x6d;)**
 
 ---
 
