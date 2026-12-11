@@ -9,9 +9,15 @@
 :root{--ink:#131424;--violet:#5D3CF5;--deep:#4224A8;--lime:#D4F53C;--muted:#5c6578;--line:#dfe3ec;--bg:#f7f8fb}
 *{box-sizing:border-box}
 body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
-header{background:var(--ink);padding:16px 24px}
-header a{color:#fff;text-decoration:none;font-weight:700}
-header a span{color:var(--lime)}
+header.top{background:#5D3CF5;color:#fff;position:sticky;top:0;z-index:10}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1120px;margin:0 auto;padding:0 24px}
+.logo{font-weight:800;font-size:1.2rem;text-decoration:none;color:#fff;display:flex;align-items:center;gap:10px}
+.logo img{width:28px;height:28px}
+.logo .accent{color:#D4F53C}
+nav.links{display:flex;gap:22px;align-items:center;font-size:.95rem}
+nav.links a{text-decoration:none;color:#fff}
+nav.links a.btn.small{background:#D4F53C;color:#131424;font-weight:700;padding:9px 18px;border-radius:999px;font-size:.92rem}
+@media (max-width:900px){nav.links a.hide-sm{display:none}}
 main{max-width:820px;margin:0 auto;padding:40px 24px 96px}
 h1{font-size:2rem;margin:0 0 12px}
 h2{font-size:1.25rem;margin:40px 0 12px;padding-top:8px;border-top:1px solid var(--line)}
@@ -28,10 +34,21 @@ th{background:#f0f2f7}
 footer{background:var(--ink);color:#c9c4ee;padding:24px;font-size:0.9rem;text-align:center}
 footer a{color:var(--lime)}
 </style>
-<meta name="google-site-verification" content="Wi0OhHJB06p1D9c_N1SUZ7-dBZ_N7BrcU0Psxizi7lw" />
 </head>
 <body>
-<header><a href="index.html">Book<span>Page</span></a></header>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="images/icon128.png" alt=""><span>Book<span class="accent">Page</span></span></a>
+    <nav class="links">
+      <a class="hide-sm" href="index.html#how">How it works</a>
+      <a class="hide-sm" href="index.html#features">Features</a>
+      <a class="hide-sm" href="privacy-policy.html">Privacy</a>
+      <a class="hide-sm" href="support.html">FAQ</a>
+      <!-- Replace # with the Chrome Web Store listing URL once published. -->
+      <a class="btn small" href="#">Add to Chrome</a>
+    </nav>
+  </div>
+</header>
 <main>
 <h1>Privacy Policy — BookPage</h1>
 <p><strong>Effective date:</strong> November 23, 2026<br><strong>Applies to:</strong> the BookPage Chrome extension (version 1.0.0 and later)</p>
