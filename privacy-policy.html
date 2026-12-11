@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — BookPage</title>
+<meta name="description" content="How the BookPage Chrome extension handles your bookmarks and settings. No accounts, no analytics, no tracking.">
+<style>
+:root{--ink:#131424;--violet:#5D3CF5;--deep:#4224A8;--lime:#D4F53C;--muted:#5c6578;--line:#dfe3ec;--bg:#f7f8fb}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--ink);padding:16px 24px}
+header a{color:#fff;text-decoration:none;font-weight:700}
+header a span{color:var(--lime)}
+main{max-width:820px;margin:0 auto;padding:40px 24px 96px}
+h1{font-size:2rem;margin:0 0 12px}
+h2{font-size:1.25rem;margin:40px 0 12px;padding-top:8px;border-top:1px solid var(--line)}
+h3{font-size:1.05rem;margin:24px 0 8px}
+a{color:var(--violet)}
+code{font:0.9em ui-monospace,Consolas,monospace;background:#eceff5;padding:1px 5px;border-radius:4px}
+em{color:var(--muted)}
+hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+ul,ol{padding-left:24px}
+li{margin:6px 0}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:0.95rem;margin:12px 0}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f0f2f7}
+footer{background:var(--ink);color:#c9c4ee;padding:24px;font-size:0.9rem;text-align:center}
+footer a{color:var(--lime)}
+</style>
+</head>
+<body>
+<header><a href="index.html">Book<span>Page</span></a></header>
+<main>
+<h1>Privacy Policy — BookPage</h1>
+<p><strong>Effective date:</strong> November 23, 2026<br><strong>Applies to:</strong> the BookPage Chrome extension (version 1.0.0 and later)</p>
+<p>BookPage turns your Chrome bookmarks into a landing page that opens on every new tab. This policy explains what data the extension reads, where it is stored, and what leaves your browser.</p>
+<p><strong>Short version:</strong> BookPage does not collect, sell, or transmit your bookmarks, browsing history, or personal information to the developer or to any analytics service. It has no accounts, no analytics, and no advertising. The only outside request it can make is for an optional background photo, which is off by default.</p>
+<hr>
+<h2>1. Data the extension accesses</h2>
+<h3>Bookmarks (read-only)</h3>
+<p>The extension reads your bookmark tree through Chrome's <code>bookmarks</code> API so it can display your folders and links on the page. It only reads bookmarks; it never creates, edits, moves, or deletes them. Bookmark data is used to render the page inside your browser and is not sent anywhere.</p>
+<h3>Settings and preferences</h3>
+<p>Your choices in the Customize panel (theme colors, column layout, which folders are shown, utility links, widget toggles, your display name, and background settings) are saved with Chrome's <code>storage</code> API under <code>chrome.storage.sync</code>. Chrome syncs this data across your signed-in Chrome profiles using your Google account, under Google's own privacy terms. The developer has no access to this data.</p>
+<h3>Favicons</h3>
+<p>Site icons are fetched through Chrome's built-in favicon service (the <code>favicon</code> permission). No icon requests are sent to the developer or to third parties. Links without an icon show a colored letter tile instead.</p>
+<h3>What is not accessed</h3>
+<p>BookPage does not read your browsing history, page content, cookies, passwords, form data, or the contents of any website you visit. It does not request access to any website's data (it requests no host permissions).</p>
+<hr>
+<h2>2. Network requests</h2>
+<p>BookPage makes no network requests in its default configuration. The exceptions are:</p>
+<ul>
+<li><strong>Background photo (optional, off by default).</strong> If you turn on a background photo, the extension loads an image from <code>images.unsplash.com</code>, the image host for <a href="https://unsplash.com">Unsplash</a>. Loading the image sends your IP address and the requested photo's identifier to Unsplash, as with any image on the web. Unsplash handles that data under its own privacy policy. If you paste a custom image URL instead, your browser loads that image from the host you enter. You can turn the background photo off at any time in Customize.</li>
+<li><strong>Search (only when you use it).</strong> Pressing Enter in the search box with no matching bookmark opens a Google search for your query in a browser tab. This is a normal page navigation, and Google handles it under its own privacy policy. Your search text is not sent by the extension itself.</li>
+<li><strong>Links you click.</strong> Opening a bookmark or utility link navigates to that site in your browser, as normal browsing.</li>
+</ul>
+<p>The extension does not include analytics, crash reporting, advertising SDKs, remote code, or any developer-operated server.</p>
+<hr>
+<h2>3. Data we do not collect, sell, or share</h2>
+<p>The developer does not collect, store on any server, sell, rent, or share:</p>
+<ul>
+<li>your bookmarks or their titles and URLs,</li>
+<li>your settings or display name,</li>
+<li>your browsing activity,</li>
+<li>your IP address (other than the Unsplash photo request described above, which goes to Unsplash, not to the developer),</li>
+<li>any personally identifiable information.</li>
+</ul>
+<p>BookPage is not used for personalized advertising and does not use or transfer data for purposes unrelated to its single purpose of displaying your bookmarks as a landing page.</p>
+<hr>
+<h2>4. Storage and retention</h2>
+<ul>
+<li>Settings are stored in Chrome's extension storage on your device and synced by Chrome as described in Section 1.</li>
+<li>Bookmarks are read from Chrome's bookmark store and are not copied to any other location.</li>
+<li>To remove all data the extension has saved, uninstall the extension. Chrome deletes its extension storage at that point.</li>
+</ul>
+<hr>
+<h2>5. Children's privacy</h2>
+<p>BookPage is not directed at children under 13 and does not knowingly collect personal information from anyone.</p>
+<hr>
+<h2>6. Changes to this policy</h2>
+<p>If the extension's data practices change, this policy will be updated, the effective date will be revised, and a notice will be included in the extension's release notes. Material changes that expand data collection will be announced before they take effect.</p>
+<hr>
+<h2>7. Contact</h2>
+<p>Questions about this policy can be sent to:</p>
+<p><strong>[Developer name]</strong><br><strong>[Contact email address]</strong><br><strong>[Project or website URL, if any]</strong></p>
+<hr>
+<h2>8. Compliance with Chrome Web Store policies</h2>
+<p>This extension uses the bookmarks permission only to display the user's bookmarks to the user. It does not transfer, sell, or use this data for advertising, creditworthiness, or any purpose unrelated to the extension's single purpose, and it does not allow humans to read the data except as needed for security or with the user's consent.</p>
+</main>
+<footer>BookPage · <a href="index.html">Home</a></footer>
+</body>
+</html>
